@@ -1,0 +1,12 @@
+torch>=2.0
+torchvision
+torchtext
+# Install PyG following the official instructions for your CUDA version.
+torch-geometric
+sentence-transformers
+scikit-learn
+pandas
+numpy
+tqdm
+uvicorn
+fastapi
